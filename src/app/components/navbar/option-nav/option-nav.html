@@ -1,0 +1,9 @@
+<div class="cont-item">
+  @for (item of menuOptions; track item) {
+    <a (click)="scrollTo($event, item.anchor)" href="#{{ item.anchor }}">
+      <div class="item">
+        <span>{{ item.label }}</span> <br />
+      </div>
+    </a>
+  }
+</div>

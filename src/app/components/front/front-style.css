@@ -1,0 +1,37 @@
+.front{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+
+.text{
+  text-align: center;
+  align-items: center;
+  align-content: center;
+}
+
+img{
+  width: 400px;
+  height: 250px;
+
+}
+
+
+@media(max-width:500px){
+
+  .front{
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+  img{
+    width: 200px;
+    height: 130px;
+
+  }
+
+  .foto{
+    text-align: center;
+  }
+}

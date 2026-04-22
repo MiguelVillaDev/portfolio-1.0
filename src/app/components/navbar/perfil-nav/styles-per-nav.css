@@ -1,0 +1,54 @@
+.icon {
+  border-radius: 50%;
+  background-color: #f2f2f0;
+  height: 40px;
+  width: 40px;
+  text-align: center;
+  align-items: center;
+  align-content: center;
+  color: #0d0d0d;
+}
+
+.cont-perfil {
+  display: grid;
+  grid-template-columns: 0.1fr 1.9fr;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+h3 {
+  margin: 0px;
+}
+p {
+  margin: 0;
+}
+
+.text-perfil {
+  margin-left: 10px;
+  align-content: center;
+}
+
+@media (max-width: 500px) {
+  .icon {
+    display: none;
+  }
+
+  .cont-perfil {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: 0;
+  }
+
+  .text-perfil {
+    display: flex;
+    margin: 0;
+  }
+  p {
+    flex: 1;
+    text-align: center;
+    font-size: smaller;
+  }
+
+  .nombre {
+    padding-right: 10px;
+  }
+}

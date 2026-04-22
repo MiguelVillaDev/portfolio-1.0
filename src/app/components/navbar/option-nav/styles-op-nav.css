@@ -1,0 +1,30 @@
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  font-size: small;
+}
+
+a:hover {
+  color: whitesmoke;
+  text-decoration: underline whitesmoke;
+}
+
+.cont-item {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1em;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 5px;
+  align-content: center;
+  height: 40px;
+  color: grey;
+}
+
+@media (max-width: 500px) {
+  .cont-item {
+    height: auto;
+  }
+}

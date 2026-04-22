@@ -1,0 +1,15 @@
+.cont-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #0d0d0d;
+  padding-top: 5px;
+
+}
+
+@media (max-width: 500px) {
+  .cont-nav {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+}
