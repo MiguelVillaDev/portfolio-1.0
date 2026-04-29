@@ -1,12 +1,11 @@
-<div [class]="claseCss()">
+<div class="technology">
   @for (item of data(); track item) {
-    <div [class]="cardCss()">
+    <div class="tech-card">
       <img src="{{ item.image }}" alt="imagen" />
       <h4>{{ item.title }}</h4>
       <p>{{ item.description }}</p>
-      @if (item.level) {
-        <p>Nivel: {{ item.level }}</p>
-      }
+      <p>Nivel: {{ item.level }}</p>
+      
     </div>
   }
 </div>

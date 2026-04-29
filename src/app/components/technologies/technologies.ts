@@ -1,17 +1,16 @@
 import { Component, signal } from '@angular/core';
 
 import { Tecnology } from '../../interfaces/technologies.interface';
-import { ItemList } from '../item-list/item-list';
+import { TechCard } from '../tech-card/tech-card';
 
 @Component({
   selector: 'app-technologies',
-  imports: [ItemList],
+  imports: [TechCard],
   templateUrl: './technologies.html',
   styleUrl: './style.technologia.css',
 })
 export class Technologies {
-  componente: string = 'technology';
-  card: string = 'tech-card';
+
 
   technology = signal<Tecnology[]>([
     {

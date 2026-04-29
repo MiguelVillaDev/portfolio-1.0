@@ -1,23 +1,31 @@
-<div class="container">
-  <div class="navbarHome">
+<main>
+  <nav>
     <app-navbar />
-  </div>
+  </nav>
 
-  <div class="aboutMeHome" id="aboutMe">
-    <app-about />
-  </div>
+  <section class="homeFront" id="front">
+    <app-front />
+  </section>
 
-  <div class="homeProjects" id="projects">
+  <section class="homeProjects" id="projects">
     <app-projects />
-  </div>
+  </section>
 
-  <div class="homeTechnology" id="technology">
+  <section class="homeTechnology" id="technology">
     <app-technologies />
-  </div>
+  </section>
 
-  <div class="homeContact" id="contactMe">
+  <section class="aboutMeHome" id="aboutMe">
+    <app-about />
+  </section>
+
+  <section class="homeContact" id="contactMe">
     <app-contact />
-  </div>
-</div>
+  </section>
+</main>
+
+<footer>
+  <app-end-page />
+</footer>
 
 <router-outlet />

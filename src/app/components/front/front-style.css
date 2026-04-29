@@ -1,37 +1,55 @@
-.front{
+.front {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1.5fr 0.5fr;
 }
 
-
-.text{
-  text-align: center;
-  align-items: center;
-  align-content: center;
+.text {
+  padding: 50px;
+  padding-left: 0;
 }
 
-img{
+.foto {
+  padding: 50px;
+  padding-left: 0;
+}
+
+img {
   width: 400px;
   height: 250px;
-
 }
 
-
-@media(max-width:500px){
-
-  .front{
-  display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: 1fr 1fr;
+.titulo-nombre {
+  font-size: 48px;
+  font-weight: 700;
 }
 
-  img{
-    width: 200px;
-    height: 130px;
+.sub-titulo {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--primary);
+}
 
+.saludo {
+  color: var(--primary);
+}
+
+h1 {
+  margin: 15px 0px 15px;
+}
+
+@media (max-width: 500px) {
+  .front {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
   }
 
-  .foto{
+  img {
+    width: 200px;
+    height: 130px;
+  }
+
+  .foto {
     text-align: center;
   }
 }

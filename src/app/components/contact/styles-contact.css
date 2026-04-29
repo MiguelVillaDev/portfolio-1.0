@@ -1,0 +1,73 @@
+.contact-cont {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 10px;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 5px;
+}
+
+#mensaje {
+  grid-row: span 3;
+  grid-column: 2/3;
+}
+
+#correo {
+  grid-column: 1/2;
+  grid-row: 2/3;
+}
+
+.social {
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px;
+  border: 2px solid rgba(0, 0, 0, 0.05);
+  margin-left: 50px;
+  padding-left: 15px;
+  justify-content: center;
+}
+
+input {
+  border-radius: 5px;
+  border: 2px solid rgba(0, 0, 0, 0.05);
+  height: 30px;
+}
+
+button {
+  border-radius: 5px;
+  border: 2px solid rgba(0, 0, 0, 0.05);
+  height: 40px;
+  background-color: var(--primary);
+  color: var(--fondo);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+}
+
+button lucide-icon {
+  margin-left: 15px;
+}
+
+textarea {
+  border-radius: 5px;
+  border: 2px solid rgba(0, 0, 0, 0.05);
+  font-family: 'Inter', sans-serif;
+}
+
+img {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.social p lucide-icon {
+  margin-right: 10px;
+  vertical-align: middle;
+}

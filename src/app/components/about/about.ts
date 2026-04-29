@@ -1,9 +1,12 @@
 import { Component } from '@angular/core';
-import { Front } from "../front/front";
+import { LucideAngularModule, UserRound } from 'lucide-angular';
 
 @Component({
   selector: 'app-about',
-  imports: [Front],
+  imports: [LucideAngularModule],
   templateUrl: './about.html',
+  styleUrl: './style-about.css',
 })
-export class About {}
+export class About {
+  user = UserRound;
+}

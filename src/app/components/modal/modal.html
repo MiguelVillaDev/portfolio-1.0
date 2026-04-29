@@ -1,0 +1,10 @@
+<div class="modal-overlay" (click)="cerrarModal()">
+  <div class="modal-content">
+    <img src="" alt="" />
+    <h2>{{ data()?.title }}</h2>
+    <p>
+      {{ data()?.description }}
+    </p>
+    <button (click)="cerrarModal()">Cerrar</button>
+  </div>
+</div>

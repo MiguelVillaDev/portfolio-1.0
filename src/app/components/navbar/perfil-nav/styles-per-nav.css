@@ -1,12 +1,12 @@
 .icon {
   border-radius: 50%;
-  background-color: #f2f2f0;
+  background-color: var(--fondo);
   height: 40px;
   width: 40px;
   text-align: center;
   align-items: center;
   align-content: center;
-  color: #0d0d0d;
+  color: var(--primary);
 }
 
 .cont-perfil {
@@ -14,17 +14,21 @@
   grid-template-columns: 0.1fr 1.9fr;
   margin-top: 5px;
   margin-bottom: 5px;
+  
 }
 h3 {
   margin: 0px;
 }
 p {
   margin: 0;
+  color: var(--fondo);
+  
 }
 
 .text-perfil {
   margin-left: 10px;
   align-content: center;
+  
 }
 
 @media (max-width: 500px) {

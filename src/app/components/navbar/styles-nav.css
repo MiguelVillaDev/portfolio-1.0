@@ -1,8 +1,9 @@
 .cont-nav {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  background-color: #0d0d0d;
-  padding-top: 5px;
+  background-color: var(--secondary);
+  padding: 5px 20px 5px 20px ;
+  align-items: center;
 
 }
 

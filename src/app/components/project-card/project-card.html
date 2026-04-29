@@ -1,0 +1,10 @@
+<div class="project">
+  @for (item of data(); track item) {
+    <div class="pro-card">
+      <lucide-icon [img]="item.icon" class="icon" />
+      <h4>{{ item.title }}</h4>
+      <p>{{ item.description }}</p>
+      <button (click)="modalService(item)">ver más</button>
+    </div>
+  }
+</div>

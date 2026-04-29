@@ -1,26 +1,28 @@
-<div>
-  <h2>Contactame</h2>
-  <p>Puedes contactarme completando el siguiente formulario o en mis redes sociales</p>
-</div>
+<div class="contact-cont">
+  <div class="content">
+    <h2>Contáctame</h2>
+    <p>
+      Si tienes un proyecto puedes contactarme enviando completando el siguiente formulario! Te
+      responderé lo antes posible!
+    </p>
+    <form action="submit">
+      <input id="nombre" type="text" placeholder="Tu nombre" />
+      <input id="correo" type="email" placeholder="Tu correo electrónico" />
+      <textarea
+        name="mensaje"
+        id="mensaje"
+        placeholder="Tu mensaje"
+        minlength="4"
+        maxlength="400"
+      ></textarea>
+      <button>Contactar <lucide-icon [img]="sendIcon" [size]="15" /></button>
+    </form>
+  </div>
 
-<div>
-  <form action="">
-    <input type="text" /> <br />
-    <input type="text" /><br />
-    <button>Contactar</button>
-  </form>
-</div>
-
-<div>
-  <p>
-    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi minima voluptatum error
-    deleniti harum, illum excepturi? Officiis totam quasi quia ea, illum neque ab mollitia nobis
-    ducimus quae vero voluptate?
-  </p>
-  <br />
-  <p>
-    Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos quo rerum impedit minima
-    voluptates recusandae quidem, dicta commodi voluptatem? Assumenda, minima expedita omnis
-    laudantium facere temporibus voluptates et aut voluptas!
-  </p>
+  <div class="social">
+    <p><lucide-icon [img]="mail" [size]="20" />miguel.villa.dev@gmail.com</p>
+    <p><img src="assets/img/github.svg" alt="github" />GitHub</p>
+    <p><img src="assets/img/linkedin.svg" alt="linkedin" />LinkedIn</p>
+    <p><lucide-icon [img]="pinHouse" [size]="20" />Ubicación - Santiago</p>
+  </div>
 </div>

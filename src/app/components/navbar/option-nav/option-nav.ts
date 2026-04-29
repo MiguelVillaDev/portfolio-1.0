@@ -9,8 +9,8 @@ import { Component } from '@angular/core';
 export class OptionNav {
   menuOptions = [
     {
-      label: 'Sobre Mi',
-      anchor: 'aboutMe',
+      label: 'Inicio',
+      anchor: 'front'
     },
     {
       label: 'Proyectos',
@@ -19,6 +19,10 @@ export class OptionNav {
     {
       label: 'Tecnologías',
       anchor: 'technology',
+    },
+    {
+      label: 'Sobre Mi',
+      anchor: 'aboutMe',
     },
     {
       label: 'Contacto',
