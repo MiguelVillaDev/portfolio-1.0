@@ -16,6 +16,5 @@ export class ProjectCard {
 
   modalService = (item: ProjectItem) => {
     this.projectService.openModal(item);
-    console.log('proyecto seleccionado', item);
   };
 }

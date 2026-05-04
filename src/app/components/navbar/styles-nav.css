@@ -2,15 +2,19 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   background-color: var(--secondary);
-  padding: 5px 20px 5px 20px ;
+  padding: var(--space-1) var(--space-5) var(--space-1) var(--space-5);
   align-items: center;
-
 }
 
-@media (max-width: 500px) {
+@media (max-width: 48rem) {
+  .cont-nav {
+    grid-template-columns: 0.5fr 1.5fr;
+  }
+}
+
+@media (max-width: 30rem) {
   .cont-nav {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 1fr 1fr;
   }
 }

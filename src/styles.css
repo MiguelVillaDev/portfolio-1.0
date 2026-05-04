@@ -6,6 +6,28 @@
   --sombras: #3a7ca5;
 }
 
+:root {
+  /* Escala de 4px o 8px es el estándar de la industria */
+  --space-1: 0.25rem; /* 4px */
+  --space-2: 0.5rem; /* 8px */
+  --space-3: 0.75rem; /* 12px */
+  --space-4: 1rem; /* 16px (Base) */
+  --space-5: 1.25rem; /* 20px */
+  --space-6: 1.5rem; /* 24px */
+  --space-7: 2rem; /* 32px */
+  --space-8: 3rem; /* 48px */
+  --space-9: 3.125rem; /* 50px */
+  --space-10: 3.75rem; /* 60px */
+  --space-11: 4.38rem; /* 70.08px */
+  --space-12: 5rem; /* 80px */
+
+  --space-page-1: 75rem; /* 1200px max-width */
+  --space-page-2: 48rem; /* 768px max-width */
+  --space-page-3: 30rem; /* 480px max-width */
+
+  --space-icon-1: 2.5rem; /* 40px */
+}
+
 /* You can add global styles to this file, and also import other style files */
 body {
   margin: 0;

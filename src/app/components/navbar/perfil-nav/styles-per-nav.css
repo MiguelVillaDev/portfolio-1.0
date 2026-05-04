@@ -1,8 +1,8 @@
 .icon {
   border-radius: 50%;
   background-color: var(--fondo);
-  height: 40px;
-  width: 40px;
+  height: var(--space-icon-1);
+  width: var(--space-icon-1);
   text-align: center;
   align-items: center;
   align-content: center;
@@ -12,9 +12,8 @@
 .cont-perfil {
   display: grid;
   grid-template-columns: 0.1fr 1.9fr;
-  margin-top: 5px;
-  margin-bottom: 5px;
-  
+  margin-top: var(--space-1);
+  margin-bottom: var(--space-1);
 }
 h3 {
   margin: 0px;
@@ -22,16 +21,22 @@ h3 {
 p {
   margin: 0;
   color: var(--fondo);
-  
 }
 
 .text-perfil {
-  margin-left: 10px;
+  margin-left: var(--space-3);
   align-content: center;
-  
 }
 
-@media (max-width: 500px) {
+/* tablet */
+@media (max-width: 48rem) {
+  .text-perfil .nombre {
+    display: none;
+  }
+}
+
+/* phone */
+@media (max-width: 30rem) {
   .icon {
     display: none;
   }
@@ -39,12 +44,12 @@ p {
   .cont-perfil {
     display: grid;
     grid-template-columns: 1fr;
+
     margin: 0;
   }
 
   .text-perfil {
-    display: flex;
-    margin: 0;
+    display: none;
   }
   p {
     flex: 1;
@@ -53,6 +58,6 @@ p {
   }
 
   .nombre {
-    padding-right: 10px;
+    padding-right: var(--space-3);
   }
 }

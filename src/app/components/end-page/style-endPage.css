@@ -1,4 +1,9 @@
 div {
   background: var(--secondary);
-  height: 50px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--fondo);
+  margin-top: 20px;
 }

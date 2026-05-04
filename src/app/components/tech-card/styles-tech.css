@@ -1,11 +1,11 @@
 .technology {
   font-size: medium;
-  max-width: 1600px;
+  max-width: var(--space-page-1);
   margin: 20px auto;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: 1fr 1fr;
-  gap: 20px;
+  gap: var(--space-3);
 }
 
 .tech-card {
@@ -14,7 +14,7 @@
   overflow: hidden;
   border: 2px solid rgba(0, 0, 0, 0.05);
   border-radius: 15px;
-  padding: 20px;
+  padding: var(--space-5);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -24,50 +24,43 @@ img {
   object-fit: contain;
   display: block;
   width: 28%;
-  height: 50px;
+  height: var(--space-page-9);
 }
 h4 {
-  margin-top: 10px;
-  margin-bottom: 10px;
+  margin-top: var(--space-3);
+  margin-bottom: var(--space-3);
   width: 70%;
   display: flex;
   justify-content: center;
 }
 
 p {
-  margin-top: 10px;
-  margin-bottom: 10px;
+  margin-top: var(--space-3);
+  margin-bottom: var(--space-3);
   width: 100%;
 }
 
-@media (max-width: 500px) {
-  .tech-card {
-    width: 200px;
-    height: 200px;
-  }
-
-  .pro-card {
-    width: 450px;
-    height: 200px;
-  }
-
-  .project {
-    font-size: 13px;
-  }
-
+/* tablet */
+@media (max-width: 48rem) {
   .technology {
-    font-size: 13px;
+    max-width: var(--space-page-2);
+  }
+}
+
+/* phone */
+
+@media (max-width: 30rem) {
+  .technology {
     grid-template-columns: 1fr 1fr;
     grid-template-rows: repeat(4, 1fr);
   }
   img {
-    width: 80px;
-    height: 65px;
+    width: 5rem;
+    height: 4.0625rem;
   }
 
-  h4,
-  p {
-    margin-top: 5px;
-    margin-bottom: 5px;
+  .tech-card {
+    width: auto;
+    height: auto;
   }
 }

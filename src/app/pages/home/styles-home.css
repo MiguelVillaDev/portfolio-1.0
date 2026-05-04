@@ -1,42 +1,66 @@
 .homeFront {
-  padding-top: 60px;
-  padding-left: 30px;
-  padding-right: 30px;
+  padding-top: var(--space-10);
+  padding-left: var(--space-7);
+  padding-right: var(--space-7);
   box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.05);
   background: radial-gradient(var(--fondo), rgba(0, 0, 0, 0.05));
 }
 
 nav {
   position: fixed;
-  max-width: 1200px;
+  max-width: var(--space-page-1);
   width: 100%;
   z-index: 100;
+  margin: 0 auto;
 }
 
 .homeProjects,
 .homeTechnology,
 .homeContact,
-.aboutMeHome,
-footer {
-  padding-top: 10px;
-  padding-left: 30px;
-  padding-right: 30px;
+.aboutMeHome {
+  padding: var(--space-3) var(--space-7) var(--space-3) var(--space-7);
 }
 
 main {
-  max-width: 1200px;
+  max-width: var(--space-page-1);
   margin: 0 auto;
 }
 
-@media (max-width: 500px) {
+footer {
+  max-width: var(--space-page-1);
+  margin: 0 auto;
+}
+
+/*tablet */
+@media (max-width: 48rem) {
   nav {
     position: fixed;
-    max-width: 500px;
+    max-width: var(--space-page-2);
     width: 100%;
   }
 
   main {
-    max-width: 500px;
+    max-width: var(--space-page-2);
     margin: 0 auto;
+  }
+  footer {
+    max-width: var(--space-page-2);
+  }
+}
+
+/*phone */
+@media (max-width: 30rem) {
+  nav {
+    position: fixed;
+    max-width: var(--space-page-3);
+    width: 100%;
+  }
+
+  main {
+    max-width: var(--space-page-3);
+    margin: 0 auto;
+  }
+  footer {
+    max-width: var(--space-page-3);
   }
 }
